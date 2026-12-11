@@ -90,6 +90,12 @@ npm test
 npx @modelcontextprotocol/inspector node src/index.js
 ```
 
+### Try it on Glama
+
+[![SpaceDesign MCP server](https://glama.ai/mcp/servers/SpaceZephyr/spacedesign-mcp/badges/card.svg)](https://glama.ai/mcp/servers/SpaceZephyr/spacedesign-mcp)
+
+On the [Glama listing](https://glama.ai/mcp/servers/SpaceZephyr/spacedesign-mcp) you can browse the server's tools, check its quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing anything.
+
 ## SpaceDesign app (full server)
 
 The [SpaceDesign](https://spacedesign.art/) desktop app has a local MCP server built in. Your agent searches design references, reads full style systems and builds prototypes and PRDs in the style you pick, from one sentence. It runs locally over stdio; its source is not published.
@@ -199,14 +205,6 @@ A [Pro license key](https://spacedesign.art/en/mcp/) unlocks full style source, 
 
 - [What is DESIGN.md](https://spacedesign.art/en/design-md/): the format, a blank template and how to load it in Claude Code, Cursor and Codex
 - [awesome-design-for-agents](https://github.com/SpaceZephyr/awesome-design-for-agents): the inspiration library as Markdown and JSON, the data source of the open-source server
-
-<!-- glama:begin (add after the Glama listing exists)
-## Try it on Glama
-
-[![SpaceDesign MCP server](https://glama.ai/mcp/servers/SpaceZephyr/spacedesign-mcp/badges/card.svg)](https://glama.ai/mcp/servers/SpaceZephyr/spacedesign-mcp)
-
-On the [Glama listing](https://glama.ai/mcp/servers/SpaceZephyr/spacedesign-mcp) you can browse the server's tools and check its quality score.
-glama:end -->
 
 ---
 
