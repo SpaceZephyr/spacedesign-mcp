@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-Note on Third-Party Creative Works:
-All original animations, UI screenshots, and visual designs referenced in this
-repository remain the copyright of their respective creators, credited in each
-card and in catalog/creators.md. This MIT license covers the curation taxonomy,
-bilingual tags, structured design breakdowns, JSON indexes, and search scripts.
