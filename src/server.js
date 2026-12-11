@@ -7,7 +7,7 @@ const pkg = JSON.parse(readFileSync(new URL("../package.json", import.meta.url),
 
 export const CATEGORIES = ["motion", "web", "product", "branding", "3d", "illustration", "print"];
 
-const INSTRUCTIONS = `SpaceDesign inspiration library: 778 hand-picked UI and motion design references, each with a bilingual (English and Chinese) design breakdown.
+const INSTRUCTIONS = `SpaceDesign inspiration library: 800+ hand-picked UI and motion design references, each with a bilingual (English and Chinese) design breakdown.
 - To find references, call search_inspirations with keywords for a style, component, motion or industry (English or Chinese), optionally narrowed by category.
 - Then call get_inspiration with an id for the full breakdown: highlights, techniques, design vocabulary, use cases, pitfalls and a ready-to-use prompt for rebuilding the look.
 - Borrow structure, rhythm and interaction feel. Do not copy the original brand, logo or copy, and credit the creator when you cite a case.
@@ -75,7 +75,7 @@ export function createServer(options = {}) {
     {
       title: "Search design inspirations",
       description:
-        "Search 778 curated UI and motion design references by keyword, in English or Chinese " +
+        "Search 800+ curated UI and motion design references by keyword, in English or Chinese " +
         "(for example \"onboarding\", \"glassmorphism\", \"pricing card\", \"page transition\", \"深色仪表盘\"). " +
         "Matches titles, English and Chinese tags, summaries and creator handles. Every keyword must match; " +
         "when nothing matches them all, results that match any keyword are returned and matchMode is \"any\". " +

@@ -1,7 +1,7 @@
 {
   "name": "spacedesign-mcp",
-  "version": "1.0.0",
-  "description": "Open-source MCP server for the SpaceDesign inspiration library: search 778 UI and motion design references with bilingual design breakdowns and agent prompts.",
+  "version": "1.0.1",
+  "description": "Open-source MCP server for the SpaceDesign inspiration library: search 800+ UI and motion design references with bilingual design breakdowns and agent prompts.",
   "type": "module",
   "bin": {
     "spacedesign-mcp": "src/index.js"

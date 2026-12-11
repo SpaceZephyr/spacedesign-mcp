@@ -2,7 +2,7 @@
 
 <h1 align="center">SpaceDesign MCP</h1>
 
-<p align="center">Give your coding agent taste: 778 curated design references with bilingual breakdowns, and 202 UI styles (DESIGN.md + source) for Claude Code, Cursor and Codex.</p>
+<p align="center">Give your coding agent taste: 800+ curated design references with bilingual breakdowns, and 202 UI styles (DESIGN.md + source) for Claude Code, Cursor and Codex.</p>
 
 <p align="center"><a href="https://spacedesign.art/en/mcp/">Website</a> · <a href="https://spacedesign.art/en/styles/">202 styles</a> · <a href="https://spacedesign.art/en/design-md/">What is DESIGN.md</a> · <a href="#中文">中文</a></p>
 
@@ -14,12 +14,12 @@ Two MCP servers, one library:
 | --- | --- | --- |
 | Source | Open source, MIT | Proprietary desktop app |
 | Runs on | Any OS with Node.js 18+, via `npx` | macOS 14+, Windows 10 / 11 |
-| What your agent gets | Search 778 UI and motion design references and read each full breakdown with a ready-to-use prompt | Everything on the left, plus 202 style systems, prototypes in a chosen style and PRDs |
+| What your agent gets | Search 800+ UI and motion design references and read each full breakdown with a ready-to-use prompt | Everything on the left, plus 202 style systems, prototypes in a chosen style and PRDs |
 | Tools | 3 | 16 |
 
 ## Inspiration server (open source)
 
-Your agent searches a hand-picked library of 778 UI and motion design cases (motion, product, web, branding, 3D, illustration, print) and reads a full design breakdown for each one: what makes it work, how it was built, a bilingual design vocabulary, pitfalls, and a prompt for rebuilding the look. No account or API key.
+Your agent searches a hand-picked library of 800+ UI and motion design cases (motion, product, web, branding, 3D, illustration, print) and reads a full design breakdown for each one: what makes it work, how it was built, a bilingual design vocabulary, pitfalls, and a prompt for rebuilding the look. No account or API key.
 
 ### Install
 
@@ -214,7 +214,7 @@ glama:end -->
 
 这个仓库有两部分：
 
-- **灵感库 MCP（开源，就在这个仓库）**：任何装了 Node.js 18+ 的电脑都能用。Agent 可以搜索 778 个精选 UI 和动效案例，读取每个案例的完整设计解读和可直接用的提示词。不需要账号。Claude Code 一行接入：
+- **灵感库 MCP（开源，就在这个仓库）**：任何装了 Node.js 18+ 的电脑都能用。Agent 可以搜索 800 多个精选 UI 和动效案例，读取每个案例的完整设计解读和可直接用的提示词。不需要账号。Claude Code 一行接入：
 
   ```bash
   claude mcp add -s user spacedesign-inspiration -- npx -y github:SpaceZephyr/spacedesign-mcp
