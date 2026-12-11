@@ -133,3 +133,9 @@ glama:end -->
 SpaceDesign MCP 内置在 [SpaceDesign](https://spacedesign.art/mcp/) 桌面应用里，通过 stdio 在本机运行。Agent 可以搜索 800 多个设计案例，读取 202 套风格的 DESIGN.md 和完整源码，再按你选的风格做原型、写 PRD。
 
 安装应用后，在左下角「Agent」里点你用的 Agent 旁边的「连接」即可；手动配置见上面的命令。免费版可以搜索两个库、读取每份 DESIGN.md 和设计解读的前半部分，并试做一个设计和一份 PRD；Pro 激活码解锁完整风格源码。详细说明：[spacedesign.art/mcp](https://spacedesign.art/mcp/)
+
+---
+
+## License
+
+The documentation and configuration in this repository are released under the [MIT License](LICENSE). The SpaceDesign app is proprietary software and is not covered by this license, nor are the SpaceDesign name and logo.
