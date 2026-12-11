@@ -1,0 +1,104 @@
+{
+ "updatedAt": "2026-12-09",
+ "count": 3,
+ "items": [
+  {
+   "id": "3602c4a166ebcab6",
+   "title": "Interruptible UI Animation",
+   "category": "Motion",
+   "categoryZh": "动效",
+   "categorySlug": "motion",
+   "creator": "@emilkowalski",
+   "sourceUrl": "https://x.com/emilkowalski/status/2130408379206033658",
+   "poster": "https://media.spacedesign.art/media/3602c4a166ebcab6.jpg",
+   "video": "https://media.spacedesign.art/media/3602c4a166ebcab6.mp4",
+   "cardUrl": "https://spacedesign.art/card/inspiration/3602c4a166ebcab6",
+   "file": "inspirations/motion/3602c4a166ebcab6.md",
+   "tags": [
+    "interruptible animation",
+    "layout transition",
+    "before after compare",
+    "sort reorder",
+    "selection follow",
+    "micro interaction",
+    "share sheet"
+   ],
+   "tagsZh": [
+    "可中断动画",
+    "布局过渡",
+    "对照演示",
+    "排序换位",
+    "选中态跟随",
+    "微交互",
+    "分享面板"
+   ],
+   "summary": "左右对比展示可中断动画：快速切换排序或开合分享面板时，After 侧行项会平滑滑到新位置，Before 侧会硬切跳动。"
+  },
+  {
+   "id": "4561071cd9b4c7d5",
+   "title": "Draggable Savings Curve",
+   "category": "Motion",
+   "categoryZh": "动效",
+   "categorySlug": "motion",
+   "creator": "@alexvanderzon",
+   "sourceUrl": "https://x.com/alexvanderzon/status/2076869546896740486",
+   "poster": "https://media.spacedesign.art/media/4561071cd9b4c7d5.jpg",
+   "video": "https://media.spacedesign.art/media/4561071cd9b4c7d5.mp4",
+   "cardUrl": "https://spacedesign.art/card/inspiration/4561071cd9b4c7d5",
+   "file": "inspirations/motion/4561071cd9b4c7d5.md",
+   "tags": [
+    "compound interest curve",
+    "drag handle",
+    "area chart",
+    "gradient stroke",
+    "onboarding tooltip",
+    "real-time binding",
+    "white space",
+    "easing"
+   ],
+   "tagsZh": [
+    "复利曲线",
+    "拖拽手柄",
+    "面积图",
+    "渐变描边",
+    "引导气泡",
+    "实时联动",
+    "留白",
+    "缓动"
+   ],
+   "summary": "可拖动的储蓄增长曲线，把未来收益和时间选择直接变成指尖互动。"
+  },
+  {
+   "id": "f728292cd39e5056",
+   "title": "Grids Agency Website",
+   "category": "Web",
+   "categoryZh": "网页",
+   "categorySlug": "web",
+   "creator": "@greensock",
+   "sourceUrl": "https://x.com/greensock/status/2129970369742393672",
+   "poster": "https://media.spacedesign.art/media/f728292cd39e5056.jpg",
+   "video": "https://media.spacedesign.art/media/f728292cd39e5056.mp4",
+   "cardUrl": "https://spacedesign.art/card/inspiration/f728292cd39e5056",
+   "file": "inspirations/web/f728292cd39e5056.md",
+   "tags": [
+    "display type",
+    "curriculum list",
+    "grid system",
+    "Swiss style",
+    "cropped headline",
+    "scroll to explore",
+    "editorial layout"
+   ],
+   "tagsZh": [
+    "巨幅字体",
+    "课程目录",
+    "网格系统",
+    "瑞士平面",
+    "裁切标题",
+    "滚动探索",
+    "信息排版"
+   ],
+   "summary": "Grids 课程站以巨幅裁切字体开场，右侧是带时长的课程目录，提示向下滚动探索。"
+  }
+ ]
+}

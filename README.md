@@ -2,19 +2,101 @@
 
 <h1 align="center">SpaceDesign MCP</h1>
 
-<p align="center">Give your coding agent taste: 202 UI styles (DESIGN.md + source) and 800+ design references for Claude Code, Cursor and Codex.</p>
+<p align="center">Give your coding agent taste: 778 curated design references with bilingual breakdowns, and 202 UI styles (DESIGN.md + source) for Claude Code, Cursor and Codex.</p>
 
 <p align="center"><a href="https://spacedesign.art/en/mcp/">Website</a> · <a href="https://spacedesign.art/en/styles/">202 styles</a> · <a href="https://spacedesign.art/en/design-md/">What is DESIGN.md</a> · <a href="#中文">中文</a></p>
 
 ---
 
-SpaceDesign MCP is a local MCP server built into the [SpaceDesign](https://spacedesign.art/) desktop app. Your agent searches design references, reads full style systems and builds prototypes and PRDs in the style you pick, from one sentence.
+Two MCP servers, one library:
 
-> This repository holds documentation and client configuration. The server ships inside the SpaceDesign app for macOS and Windows and runs locally over stdio. Its source is not published here.
+| | Inspiration server (this repo) | SpaceDesign app |
+| --- | --- | --- |
+| Source | Open source, MIT | Proprietary desktop app |
+| Runs on | Any OS with Node.js 18+, via `npx` | macOS 14+, Windows 10 / 11 |
+| What your agent gets | Search 778 UI and motion design references and read each full breakdown with a ready-to-use prompt | Everything on the left, plus 202 style systems, prototypes in a chosen style and PRDs |
+| Tools | 3 | 16 |
+
+## Inspiration server (open source)
+
+Your agent searches a hand-picked library of 778 UI and motion design cases (motion, product, web, branding, 3D, illustration, print) and reads a full design breakdown for each one: what makes it work, how it was built, a bilingual design vocabulary, pitfalls, and a prompt for rebuilding the look. No account or API key.
+
+### Install
+
+<details open>
+<summary><b>Claude Code</b></summary>
+
+```bash
+claude mcp add -s user spacedesign-inspiration -- npx -y github:SpaceZephyr/spacedesign-mcp
+```
+
+</details>
+
+<details>
+<summary><b>Cursor, Claude Desktop, VS Code and other clients</b></summary>
+
+```json
+{
+  "mcpServers": {
+    "spacedesign-inspiration": {
+      "command": "npx",
+      "args": ["-y", "github:SpaceZephyr/spacedesign-mcp"]
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><b>Codex</b></summary>
+
+Add to `~/.codex/config.toml`:
+
+```toml
+[mcp_servers.spacedesign-inspiration]
+command = "npx"
+args = ["-y", "github:SpaceZephyr/spacedesign-mcp"]
+```
+
+</details>
+
+Then ask in one sentence:
+
+> Find three onboarding motion references in the SpaceDesign inspiration library and rebuild the best one for our signup flow.
+
+### Tools
+
+| Tool | What it does |
+| --- | --- |
+| `search_inspirations` | Search by keyword in English or Chinese, filter by category, page through results |
+| `get_inspiration` | Read one case in full: overview, prompt (English and Chinese), highlights, vocabulary, techniques, use cases, pitfalls, practice, poster, video and original post |
+| `list_inspiration_categories` | List the categories and how many cases each has |
+
+### Data and configuration
+
+The server reads the library from [awesome-design-for-agents](https://github.com/SpaceZephyr/awesome-design-for-agents) on GitHub and falls back to the jsDelivr mirror, so new cases show up without an update. Nothing is fetched until the first tool call.
+
+| Variable | Use |
+| --- | --- |
+| `SPACEDESIGN_DATA_DIR` | Read from a local clone of awesome-design-for-agents instead, for offline use |
+| `SPACEDESIGN_DATA_URL` | Read from another mirror of that repo |
+
+### Development
+
+```bash
+npm install
+npm test
+npx @modelcontextprotocol/inspector node src/index.js
+```
+
+## SpaceDesign app (full server)
+
+The [SpaceDesign](https://spacedesign.art/) desktop app has a local MCP server built in. Your agent searches design references, reads full style systems and builds prototypes and PRDs in the style you pick, from one sentence. It runs locally over stdio; its source is not published.
 
 ![Connect SpaceDesign to your agent](assets/agent.png)
 
-## Install
+### Install
 
 **1. Install the app.** macOS 14+ or Windows 10 / 11 (64-bit): [download from spacedesign.art](https://spacedesign.art/en/mcp/). No API key or account needed.
 
@@ -87,7 +169,7 @@ Use the same `mcpServers` JSON as Cursor. For Claude Desktop the file is `~/Libr
 
 > Find a few scroll storytelling cases in the SpaceDesign inspiration library, then build our landing page in the A24 Indie Film Gallery style.
 
-## Tools
+### Tools
 
 | Tool | What it does |
 | --- | --- |
@@ -107,7 +189,7 @@ Use the same `mcpServers` JSON as Cursor. For Claude Desktop the file is `~/Libr
 
 ![The style library](assets/library.png)
 
-## Free and Pro
+### Free and Pro
 
 Free: connect the MCP, search both libraries, read the first half of each `DESIGN.md` and inspiration breakdown, and try one design and one PRD.
 
@@ -116,7 +198,7 @@ A [Pro license key](https://spacedesign.art/en/mcp/) unlocks full style source, 
 ## Related
 
 - [What is DESIGN.md](https://spacedesign.art/en/design-md/): the format, a blank template and how to load it in Claude Code, Cursor and Codex
-- [awesome-design-for-agents](https://github.com/SpaceZephyr/awesome-design-for-agents): 778 design references with bilingual breakdowns, free and open source
+- [awesome-design-for-agents](https://github.com/SpaceZephyr/awesome-design-for-agents): the inspiration library as Markdown and JSON, the data source of the open-source server
 
 <!-- glama:begin (add after the Glama listing exists)
 ## Try it on Glama
@@ -130,12 +212,18 @@ glama:end -->
 
 ## 中文
 
-SpaceDesign MCP 内置在 [SpaceDesign](https://spacedesign.art/mcp/) 桌面应用里，通过 stdio 在本机运行。Agent 可以搜索 800 多个设计案例，读取 202 套风格的 DESIGN.md 和完整源码，再按你选的风格做原型、写 PRD。
+这个仓库有两部分：
 
-安装应用后，在左下角「Agent」里点你用的 Agent 旁边的「连接」即可；手动配置见上面的命令。免费版可以搜索两个库、读取每份 DESIGN.md 和设计解读的前半部分，并试做一个设计和一份 PRD；Pro 激活码解锁完整风格源码。详细说明：[spacedesign.art/mcp](https://spacedesign.art/mcp/)
+- **灵感库 MCP（开源，就在这个仓库）**：任何装了 Node.js 18+ 的电脑都能用。Agent 可以搜索 778 个精选 UI 和动效案例，读取每个案例的完整设计解读和可直接用的提示词。不需要账号。Claude Code 一行接入：
+
+  ```bash
+  claude mcp add -s user spacedesign-inspiration -- npx -y github:SpaceZephyr/spacedesign-mcp
+  ```
+
+- **SpaceDesign 应用内置的完整 MCP**：在 macOS 和 Windows 上通过 stdio 在本机运行，除了灵感库，还能读取 202 套风格的 DESIGN.md 和完整源码，按你选的风格做原型、写 PRD。安装应用后，在左下角「Agent」里点你用的 Agent 旁边的「连接」即可。免费版可以搜索两个库、读取每份 DESIGN.md 和设计解读的前半部分，并试做一个设计和一份 PRD；Pro 激活码解锁完整风格源码。详细说明：[spacedesign.art/mcp](https://spacedesign.art/mcp/)
 
 ---
 
 ## License
 
-The documentation and configuration in this repository are released under the [MIT License](LICENSE). The SpaceDesign app is proprietary software and is not covered by this license, nor are the SpaceDesign name and logo.
+The inspiration server code, documentation and configuration in this repository are released under the [MIT License](LICENSE). The design breakdowns it serves come from [awesome-design-for-agents](https://github.com/SpaceZephyr/awesome-design-for-agents) (MIT); the original animations, screenshots and designs remain the copyright of their creators, credited in every case. The SpaceDesign app is proprietary software and is not covered by this license, nor are the SpaceDesign name and logo.
