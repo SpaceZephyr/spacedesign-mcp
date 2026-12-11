@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.SpaceZephyr/spacedesign",
+  "title": "SpaceDesign",
+  "description": "Design MCP: 202 UI styles with DESIGN.md and source, 800+ design references, prototypes and PRDs",
+  "websiteUrl": "https://spacedesign.art/en/mcp/",
+  "repository": {
+    "url": "https://github.com/SpaceZephyr/spacedesign-mcp",
+    "source": "github"
+  },
+  "version": "1.4.12"
+}
